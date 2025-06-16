@@ -1,0 +1,66 @@
+---
+---
+
+<header class="w-full !overflow-hidden z-50 border-b border-[#ffffff80] max-lg:px-[32px] " >
+  <nav class="container flex justify-around max-lg:justify-between  items-center text-white mx-auto">
+    <div class="text-[24px]  tracking-wider">
+      MRP RENOVATION
+    </div>
+
+    <ul class="flex space-x-8 text-[16px]  font-medium max-lg:hidden">
+      <li class="py-[38px]">
+        <a href="#home" class=" transition  py-[38px] px-[18px] hover:bg-white/5">HOME</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#about" class=" transition  py-[38px] px-[18px] hover:bg-white/5">ABOUT</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#portfolio" class=" transition  py-[38px] px-[18px] hover:bg-white/5">PORTFOLIO</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#contact" class=" transition  py-[38px] px-[18px] hover:bg-white/5">CONTACT</a>
+      </li>
+    </ul>
+    <div class="hidden max-lg:block py-[38px]">
+  <input type="checkbox" name="" id="toggle">
+        <label for="toggle" class="toggler">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </label>
+    </div>
+    
+  </nav>
+   <ul class=" w-[100vw]  flex  flex-col transition-smooth left-[100vw] top-[100px] justify-center items-center text-white fixed bg-[#070707]" id="dropdown">
+      <li class="py-[38px]">
+        <a href="#home" class=" transition  py-[38px] px-[18px] ">HOME</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#about" class=" transition  py-[38px] px-[18px]">ABOUT</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#portfolio" class=" transition  py-[38px] px-[18px] ">PORTFOLIO</a>
+      </li>
+      <li class="py-[38px]">
+        <a href="#contact" class=" transition  py-[38px] px-[18px] ">CONTACT</a>
+      </li>
+    </ul>
+</header>
+
+<script defer>
+  let dropdown=document.getElementById("dropdown")
+   document.getElementById("toggle").addEventListener("click",()=>{
+    if(dropdown){
+      if(dropdown.style.left=="0%"){
+    dropdown.style.left="100%"
+   
+
+      }
+      else{
+        dropdown.style.left="0%"
+   
+      }
+    }
+
+   })
+   </script> 

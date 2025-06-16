@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+ body {
+  font-family: 'Switzer', sans-serif;
+}
+.hero-animater {
+  animation: example 5s ease-in-out 0.4s 1 alternate;
+}
+
+@keyframes example {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+.transition-smooth{
+  transition: all ease 0.3s;
+}
+
+.hero-side-animator::after {
+  content: "";
+  display: block;            
+  animation: heroline  5s ease-in-out 0.4s 1 ;
+}
+@keyframes heroline {
+  0% {
+    height: 0;
+  }
+  100% {
+    height: 50%;
+  }
+}
+ .toggler{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 30px;
+    align-items: flex-end;
+    cursor: pointer;
+  }
+ input#toggle{
+    display: none;
+  }
+  .toggler .line{
+    width: 100%;
+    display: block;
+    height: 1px;
+    background: #fff;
+    transition: all ease 0.2s;
+  }
+  .toggler .line:nth-child(2){
+    width: 80%;
+  }
+
+    input[type="checkbox"]:checked + label .line:nth-child(2) {
+      opacity: 0;
+   }
+   
+    input[type="checkbox"]:checked + label .line:nth-child(1) {
+     transform: translate3d(0px, 15px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(45deg) skew(0deg, 0deg);
+    transform-style: preserve-3d;
+   }
+   
+    input[type="checkbox"]:checked + label .line:nth-child(3) {
+      transform: translate3d(0px, -14px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(-45deg) skew(0deg, 0deg);
+    transform-style: preserve-3d;
+   }
+.animated-sideline{
+  animation: animatedline 5s ease-in-out 0.4s 1 alternate;
+}
+@keyframes animatedline {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 200px;
+  }
+}
