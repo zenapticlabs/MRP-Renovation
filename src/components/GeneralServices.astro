@@ -1,0 +1,41 @@
+---
+import GeneralServicesGrid from "./GeneralServicesGrid.astro"
+---
+
+<section class="bg-white px-6 py-[100px]">
+  <div class="max-w-7xl mx-auto">
+    <div
+      class="flex justify-between items-center max-lg:flex-col max-lg:justify-center"
+    >
+      <div class="mb-12 max-lg:text-start">
+        <h3 class="text-[18px]  tracking-widest font-medium text-gray-600 mb-2">
+          Our Services <span
+            class="h-[1px] ml-4 max-lg:ml-0 bg-black inline-block animated-sideline w-[200px] max-lg:w-full"
+          ></span>
+        </h3>
+        <h2 class="text-3xl md:text-[42px] font-semibold text-gray-900 mb-8">
+          A broad set of general<br class="max-lg:hidden" /> contracting services
+        </h2>
+
+        <button
+          class="mt-6 border border-black px-4 py-2 text-sm uppercase tracking-wider hover:bg-black hover:text-white transition"
+        >
+          Browse all services
+        </button>
+      </div>
+
+      <div class="self-center">
+        <p
+          class="text-[18px]  text-gray-600 mt-4 w-[576px] max-lg:w-full max-lg:mb-[60px]"
+        >
+          Our firm offers a diverse range of general contracting services,
+          accommodating both residential and commercial projects, including
+          remodeling, custom builds, and renovations, all delivered with expert
+          precision and professional care.
+        </p>
+      </div>
+    </div>
+
+   <GeneralServicesGrid />
+  </div>
+</section>

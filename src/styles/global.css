@@ -1,10 +1,16 @@
 @import "tailwindcss";
+*{
+  scroll-behavior: smooth !important;
+  scroll-behavior: smooth;
+  scroll-padding-top: 0;
+  scroll-timeline: auto;
 
+}
  body {
   font-family: 'Switzer', sans-serif;
 }
 .hero-animater {
-  animation: example 5s ease-in-out 0.4s 1 alternate;
+  animation: example 1s ease-in-out  1 alternate;
 }
 
 @keyframes example {
@@ -16,13 +22,13 @@
   }
 }
 .transition-smooth{
-  transition: all ease 0.3s;
+  transition: all ease 0.1s;
 }
 
 .hero-side-animator::after {
   content: "";
   display: block;            
-  animation: heroline  5s ease-in-out 0.4s 1 ;
+  animation: heroline  1s ease-in-out  1 ;
 }
 @keyframes heroline {
   0% {
@@ -49,7 +55,7 @@
     display: block;
     height: 1px;
     background: #fff;
-    transition: all ease 0.2s;
+    transition: all ease 0.1s;
   }
   .toggler .line:nth-child(2){
     width: 80%;
@@ -69,7 +75,7 @@
     transform-style: preserve-3d;
    }
 .animated-sideline{
-  animation: animatedline 5s ease-in-out 0.4s 1 alternate;
+  animation: animatedline 1s ease-in-out  1 alternate;
 }
 @keyframes animatedline {
   0% {
@@ -79,3 +85,19 @@
     width: 200px;
   }
 }
+@keyframes dropIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  
+  100% {
+   opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.animate-drop-in {
+  animation: dropIn 1s ease-in-out ;
+}
+
