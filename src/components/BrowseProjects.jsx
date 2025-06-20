@@ -7,7 +7,7 @@ const slides = [
     location: "Chicago, IL - Wicker Park",
     image:
       "assets/portfolio-carousel/slide-1.jpg",
-      path:"/paintingflooring"
+      path:"/commercialinterior"
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const slides = [
     location: "Elgin, IL",
     image:
       "assets/portfolio-carousel/slide-4.jpg",
-        path:"/paintingflooring"
+        path:"/residentialremodel"
   },
   {
     id: 4,
@@ -31,7 +31,7 @@ const slides = [
     location: "Chicago, IL - Logan Square",
     image:
       "assets/portfolio-carousel/slide-3.jpg",
-        path:"/paintingflooring"
+        path:"/interiorremodel"
   },
   {
     id: 5,
@@ -39,7 +39,7 @@ const slides = [
     location: "Chicago, IL - Logan Square",
     image:
       "assets/portfolio-carousel/slide-5.jpg",
-        path:"/paintingflooring"
+        path:"/drywallinstallation"
   },
 ];
 
@@ -84,7 +84,7 @@ const Carousel = () => {
       <button
         onClick={handlePrev}
         disabled={currentIndex === 0}
-        className={`absolute  left-16 max-lg:left-7 cursor-pointer bottom-1 text-[28px] -translate-y-1/2  font-extrabold z-10  w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
+        className={`absolute  left-16 max-lg:left-7  bottom-1 text-[28px] -translate-y-1/2  font-extrabold z-10  w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
           currentIndex === 0 ? " text-gray-500" : "text-white hover:bg-gray-900"
         }`}
       >
@@ -93,7 +93,7 @@ const Carousel = () => {
       <button
         onClick={handleNext}
         disabled={currentIndex === slides.length - 1}
-        className={`absolute right-16  cursor-pointer bottom-1 max-lg:right-7 text-[28px] -translate-y-1/2  z-10  font-extrabold w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
+        className={`absolute right-16 bottom-1 max-lg:right-7 text-[28px] -translate-y-1/2  z-10  font-extrabold w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
           currentIndex === slides.length - 1 ? "text-gray-500" : "text-white hover:bg-gray-900"
         }`}
       >
