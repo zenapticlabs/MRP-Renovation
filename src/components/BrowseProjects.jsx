@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect } from "react";
-
 const slides = [
   {
     id: 1,
@@ -7,7 +6,7 @@ const slides = [
     location: "Chicago, IL - Wicker Park",
     image:
       "assets/portfolio-carousel/slide-1.jpg",
-      path:"/paintingflooring"
+      path:"/commercialinterior"
   },
   {
     id: 2,
@@ -23,7 +22,7 @@ const slides = [
     location: "Elgin, IL",
     image:
       "assets/portfolio-carousel/slide-4.jpg",
-        path:"/paintingflooring"
+        path:"/residentialremodel"
   },
   {
     id: 4,
@@ -31,7 +30,7 @@ const slides = [
     location: "Chicago, IL - Logan Square",
     image:
       "assets/portfolio-carousel/slide-3.jpg",
-        path:"/paintingflooring"
+        path:"/interiorremodel"
   },
   {
     id: 5,
@@ -39,7 +38,7 @@ const slides = [
     location: "Chicago, IL - Logan Square",
     image:
       "assets/portfolio-carousel/slide-5.jpg",
-        path:"/paintingflooring"
+        path:"/drywallinstallation"
   },
 ];
 
@@ -75,6 +74,7 @@ const Carousel = () => {
   };
 
   return (
+    <>
     <div className="relative w-full bg-black text-white py-10">
         <p className="text-[16px] w-full text-center uppercase mb-4" >Our Portfolio</p>
       <h2 className="text-center text-[32px] max-md:text-[28px] max-md:px-3 lg:text-[42px] font-light mb-10">
@@ -84,7 +84,7 @@ const Carousel = () => {
       <button
         onClick={handlePrev}
         disabled={currentIndex === 0}
-        className={`absolute  left-16 max-lg:left-7 cursor-pointer bottom-1 text-[28px] -translate-y-1/2  font-extrabold z-10  w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
+        className={`absolute  left-16 max-lg:left-7  bottom-1 text-[28px] -translate-y-1/2  font-extrabold z-10  w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
           currentIndex === 0 ? " text-gray-500" : "text-white hover:bg-gray-900"
         }`}
       >
@@ -93,7 +93,7 @@ const Carousel = () => {
       <button
         onClick={handleNext}
         disabled={currentIndex === slides.length - 1}
-        className={`absolute right-16  cursor-pointer bottom-1 max-lg:right-7 text-[28px] -translate-y-1/2  z-10  font-extrabold w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
+        className={`absolute right-16 bottom-1 max-lg:right-7 text-[28px] -translate-y-1/2  z-10  font-extrabold w-[52px] h-[52px] text-center rounded-full  transition-colors pb-1  bg-gray-800 ${
           currentIndex === slides.length - 1 ? "text-gray-500" : "text-white hover:bg-gray-900"
         }`}
       >
@@ -131,7 +131,20 @@ const Carousel = () => {
           </a>
         ))}
       </div>
+      
     </div>
+      <div className="min-h-[300px] bg-black flex max-md:flex-col  items-start pt-16 justify-center">
+      <div className="flex max-md:flex-col max-md:justify-center max-md:items-center max-md:space-y-8 max-md:space-x-0 space-x-8 max-md:w-full">
+        <button className="bg-white text-black max-md:w-[80%] hover:bg-black hover:text-white border-[2px] hover:border-white px-10 py-[22px] uppercase text-sm tracking-wide">
+          Contact
+        </button>
+
+        <a href="/portfolio" className="bg-black max-md:text-center text-white max-md:w-[80%] border border-white hover:text-black hover:bg-white px-10 py-[22px] uppercase text-sm tracking-wide">
+          Browse Portfolio
+        </a>
+      </div>
+    </div>
+    </>
   );
 };
 
