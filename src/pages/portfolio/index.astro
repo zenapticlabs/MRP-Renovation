@@ -1,0 +1,107 @@
+---
+const slides = [
+  {
+    id: 1,
+    title: "Commercial Interior Buildout",
+    location: "Chicago, IL - Wicker Park",
+    image:
+      "assets/portfolio-carousel/slide-1.jpg",
+      path:"/commercialinterior"
+  },
+  {
+    id: 2,
+    title: "Residential Flooring & Painting",
+    location: "Addison, IL",
+    image:
+      "assets/portfolio-carousel/slide-2.jpg",
+       path:"/paintingflooring"
+  },
+  {
+    id: 3,
+    title: "Residential Full Bathroom Remodel",
+    location: "Elgin, IL",
+    image:
+      "assets/portfolio-carousel/slide-4.jpg",
+        path:"/residentialremodel"
+  },
+  {
+    id: 4,
+    title: "Residential Interior Remodel",
+    location: "Chicago, IL - Logan Square",
+    image:
+      "assets/portfolio-carousel/slide-3.jpg",
+        path:"/interiorremodel"
+  },
+  {
+    id: 5,
+    title: "Residential Drywall Installation & Painting",
+    location: "Chicago, IL - Logan Square",
+    image:
+      "assets/portfolio-carousel/slide-5.jpg",
+        path:"/drywallinstallation"
+  },
+];
+import Header from "../../components/Header.astro";
+import Layout from "../../layouts/Layout.astro";
+---
+<Layout >
+  <Header />
+  <section class="bg-black  text-white py-36 max-lg:py-20 max-md:py-10 px-4 text-center w-full outline-4 outline-black/70">
+  <h2 class="text-[60px] max-lg:text-[52px] max-md:text-[36px] font-light mb-4  animate-drop-in">Portfolio</h2>
+  <p class="text-[20px]  text-gray-200 max-w-xl mx-auto mb-10  animate-drop-in tracking-normal">
+    Explore our gallery of transformations where each project tells a story of revitalization
+  </p>
+  <div class="w-[80%]  bg-white/20 mx-auto" />
+  <span class="h-[1px] bg-white mx-auto !block hero-animater-portfolio w-[40%] "></span>
+  
+</section>
+
+
+<div class="w-full py-[100px] max-lg:py-[80px] max-md:py-[50px] flex justify-center items-center !overflow-hidden">
+  <div class=" flex flex-col  w-[90%] max-md:w-[95%]">
+
+  {slides.map((slide, index) => (
+    <a
+       href={slide.path}
+    class=" flex justify-center w-full my-[50px] px-[3vw] max-lg:my-[50px]   flex-row-reverse max-lg:flex-col-reverse items-center gap-4 snap-center cursor-pointer   overflow-hidden group transition-transform"
+    >
+      <div class="w-[60%] max-lg:w-full  h-[65vh] max-lg:h-[40vh] !overflow-hidden">
+   <img
+        src={slide.image}
+        alt={slide.title}
+        class="w-full h-full object-cover transition-transform duration-300 hover:scale-110 "
+      />
+      </div>
+   
+      <div class="w-[35%] max-lg:w-full justify-center  inset-0 flex items-center flex-col  ">
+        <div class="text-[16px] opacity-70 mb-[26px] self-start">
+          {String(index + 1).padStart(2, "0")} &mdash;{" "}
+          {String(slides.length).padStart(2, "0")}
+        </div>
+        <h3 class="text-[38px]  font-extralight align-baseline self-start max-md:text-[42px] mb-[16px]">
+          {slide.title}
+        </h3>
+        <p class="text-[16px] text-black  self-start mb-[32px]">{slide.location}</p>
+        <button class="text-[16px] uppercase tracking-wide border-t self-start border-white pt-2 w-fit">
+          View Project
+        </button>
+      </div>
+    </a>
+  ))}
+  </div>
+
+</div>
+</Layout>
+<script>
+  const nav = document.getElementById('nav');
+  if (nav) {
+    nav.style.background= "black";
+    nav.style.paddingLeft="32px"
+    nav.style.paddingRight="32px" 
+ 
+  }
+ let header =document.getElementById("header")
+ if(header){
+  header.style.padding ='0px'
+ }
+</script>

@@ -1,0 +1,95 @@
+---
+const {
+  date = "Jan 2023",
+  category = "RESIDENTIAL",
+  title = "Residential Full Bathroom Remodel",
+  description = `Our latest bathroom renovation demonstrates a dramatic transformation from dated to modern chic. We started by stripping the space down to its studs, revealing the bare bones of the room. Our team then meticulously rebuilt the area, installing sleek new fixtures, contemporary hexagonal floor tiles, and a sophisticated black-tiled shower area. The final reveal is a stylish and functional bathroom with clean lines and a monochromatic color scheme, showcasing our commitment to quality craftsmanship and design excellence.`,
+  image = "/assets/portfolio-carousel/slide-3.jpg"
+} = Astro.props;
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/Header.astro";
+const imagePaths = [
+  "/assets/portfolio-carousel/slide-3.jpg",
+  "/assets/remodelbathroom-01.jpg",
+  "assets/remodelbathroom-02.jpg",
+  "/assets/remodelbathroom-03.jpg",
+];
+
+
+import StoreGallery from "../../components/StoreGallery.tsx";
+---
+<Layout>
+  <Header />
+<section class="bg-black w-full flex justify-center items-center outline-4 h-[600px]  outline-black/70" >
+  <div class="border-l  border-white/30  w-[80%] max-md:w-full  my-[100px] pl-[100px] max-md:pl-4 h-fit self-baseline  ">
+    <p class="uppercase tracking-widest text-sm text-white/60 animate-drop-in mb-[40px]">
+      {date} <span class="mx-2">—</span> {category}
+    </p>
+    <h2 class="text-4xl md:text-5xl font-light  text-white animate-drop-in mb-[40px]">{title}</h2>
+    <p class="text-white/70 leading-relaxed text-sm md:text-base max-w-3xl animate-drop-in mb-[40px]">{description}</p>
+  </div>
+
+ 
+</section>
+ <div class="w-[80%] relative group cursor-pointer top-[-150px] h-[80vh] max-lg:h-[30vh] max-md:[10vh] mx-auto overflow-hidden animate-drop-in">
+    <img
+      src={image}
+      alt={title}
+      class="w-full  h-full object-center object-cover"
+    />
+  </div>
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-b border-gray-200">
+  <h2 class="text-[16px] font-semibold tracking-widest uppercase text-gray-600 mb-8 relative group cursor-pointer">
+    Project Details
+    <span class="block w-16 border-b-2 border-black mt-2"></span>
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-5 gap-8 text-gray-900">
+    <div>
+      <p class="text-[18px] text-gray-500 mb-1">Client</p>
+      <p class="text-[28px] font-medium">Luis R</p>
+    </div>
+    <div>
+      <p class="text-[18px] text-gray-500 mb-1">Date</p>
+      <p class="text-[28px] font-medium">Jan 2023</p>
+    </div>
+    <div>
+      <p class="text-[18px] text-gray-500 mb-1">Location</p>
+      <p class="text-[28px] font-medium">Elgin, IL</p>
+    </div>
+    <div class="col-span-2 max-md:col-span-1">
+      <p class="text-[18px] text-gray-500 mb-1">Services</p>
+      <ul class="text-[28px] font-medium space-y-1">
+        <li>Bathroom Remodel</li>
+        
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+  <h3 class="text-sm uppercase tracking-widest text-center text-gray-500">Project Gallery</h3>
+  <h2 class="text-2xl md:text-3xl font-light text-center mb-10 text-gray-800">
+ Take a look at the gallery of the project end result
+  </h2>
+
+
+</section>
+ <StoreGallery client:load imagePaths={imagePaths} />
+
+
+</Layout>
+<script>
+  const nav = document.getElementById('nav');
+  if (nav) {
+    nav.style.background= "black";
+    nav.style.paddingLeft="32px"
+    nav.style.paddingRight="32px" 
+ 
+  }
+ let header =document.getElementById("header")
+ if(header){
+  header.style.padding ='0px'
+ }
+ 
+</script>

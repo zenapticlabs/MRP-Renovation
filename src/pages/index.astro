@@ -3,12 +3,19 @@ import Layout from "../layouts/Layout.astro";
 import Hero from "../components/Hero.astro";
 import ProfessionalRenovation from "../components/ProfessionalRenovation.astro";
 import GeneralServices from "../components/GeneralServices.astro";
-import BrowseProjects from "../components/BrowseProjects.jsx";
+import Carousel  from "../components/BrowseProjects";
 ---
 
 <Layout>
   <Hero />
   <ProfessionalRenovation />
   <GeneralServices />
-  <BrowseProjects client:load />
+  <Carousel client:load /> 
 </Layout>
+<script>
+  const nav = document.getElementById('nav');
+  if (nav) {
+    nav.style.background = "transparent";
+  }
+
+</script>
