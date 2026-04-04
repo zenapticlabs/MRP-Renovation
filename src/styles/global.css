@@ -96,8 +96,45 @@
     transform: translateY(0px);
   }
 }
+@keyframes dropMenu {
+  0% {
+   transform:translateX(-100%) ;
+  }
+  
+  100% {
+    transform:translateX(0%);
+  }
+}
+
 
 .animate-drop-in {
   animation: dropIn 1s ease-in-out ;
 }
+.animate-drop-menu {
+  animation: dropMenu 0.7s ease-in-out ;
+}
 
+
+.hero-animater-portfolio{
+   animation: animated-line 1s ease-in-out  1 alternate;
+}
+@keyframes animated-line {
+  0% {
+    width: 0;
+  }
+  100% {
+
+    width: 40%;
+  }
+}
+.about-animator{
+  animation: aboutanimation 2s ease-in-out 0s 1 ;
+}
+@keyframes aboutanimation {
+  0%{
+    width: 0px;
+  }
+  100%{
+    width: 220px;
+  }
+}

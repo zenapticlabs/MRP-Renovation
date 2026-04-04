@@ -1,0 +1,78 @@
+---
+import GeneralServicesGrid from "../../components/GeneralServicesGrid.astro";
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/Header.astro";
+---
+
+<Layout>
+  <Header />
+  <section
+    class="bg-black text-white py-36 max-lg:py-20 max-md:py-10 px-4 text-center w-full outline-4 outline-black/70"
+  >
+<h2 class="text-[60px] max-lg:text-[52px] max-md:text-[36px] font-light mb-1  animate-drop-in">Services</h2>
+  <p class="text-[16px]  text-[#DADADA] max-w-xl mx-auto mb-24  animate-drop-in tracking-normal">
+ Discover a suite of services tailored to enhance your space
+  </p>
+  <div class="w-[70%]  bg-white/20 mx-auto border-[1px] border-white/40"  />
+  <span class="h-[2px] bg-white mx-auto !block relative bottom-[2px] hero-animater-portfolio w-[40%] "></span>
+  
+  </section>
+
+
+    <section class="py-16 px-3 md:px-0 bg-white">
+      <div class="max-w-[80%] mx-auto ">
+        <h2
+          class="uppercase text-[16px] text-start tracking-widest font-semibold text-gray-900 pb-1 "
+        >
+          Our Services Offered
+        </h2>
+       <span
+      class="h-[1px] bg-black about-animator !block w-[220px]"
+    ></span>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 mt-[60px] gap-8 text-gray-600 text-base"
+        >
+          <ul class="space-y-4 text-[18px]">
+            {
+              [
+                "Drywall Installation & Repair",
+                "Framing",
+                "Laminate, Tile & Hardwood Flooring",
+                "Bathroom Remodel",
+                "Deck Restoration",
+              ].map((service) => <li>{service}</li>)
+            }
+          </ul>
+          <ul class="space-y-4 ml-2 max-lg:ml-0">
+            {
+              [
+                "Indoor/Outdoor Painting",
+                "Tile & Backsplash Installation",
+                "Kitchen Remodel",
+                "Electrical Work",
+                "Plumbing",
+              ].map((service) => <li>{service}</li>)
+            }
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  <div class="w-[80%] overflow-hidden mx-auto pt-[50px] pb-[100px]">
+  <GeneralServicesGrid />
+  </div>
+</Layout>
+<script>
+  const nav = document.getElementById("nav");
+  if (nav) {
+    nav.style.background = "black";
+    nav.style.paddingLeft = "32px";
+    nav.style.paddingRight = "32px";
+  }
+  let header = document.getElementById("header");
+  if (header) {
+    header.style.padding = "0px";
+  }
+  
+</script>
